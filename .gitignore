@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Models (too large for git — transformer checkpoints on HuggingFace Hub)
+models/checkpoints/
+# Keep logistic regression and H4 artifacts (small enough for git)
+!models/logistic_regression/
+
+# Large data files
+data/raw/*.jsonl
+data/raw/*.json
+data/raw/*.csv
+data/processed/*.csv
+data/adversarial/*.csv
+data/supplementary/*.csv
+
+# wandb
+wandb/
+**/wandb/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/*.log
+
+# Local project context and tool settings
+.claude/
+CLAUDE.md
